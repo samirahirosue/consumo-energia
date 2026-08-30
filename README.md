@@ -9,6 +9,7 @@ Os cálculos se baseiam nas seguintes equações:
 consumo_mensal = (potencia_watts * tempo_diario_horas * 30) / 1000 
 
 tarifa_kwh = 0.75
+
 custo_estimado = consumo_mensal * tarifa_kwh
 
 Onde 0.75 refere-se à tarifa de energia elétrica em R$/kWh
